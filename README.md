@@ -1,4 +1,4 @@
-Multi-Core Operating System Scheduler Simulation
+# Multi-Core Operating System Scheduler Simulation
 This project is a high-fidelity, multi-threaded simulation of a core Operating System kernel component: the CPU Scheduler. It models preemptive Round Robin scheduling across multiple CPU cores, handling essential process lifecycle events including CPU bursts, I/O wait states, and context switching.
 
 The simulation utilizes Python's threading and queue modules to accurately represent concurrency and resource queues. A detailed Gantt Chart visualization is produced upon completion to provide verifiable performance analysis of core utilization and process execution flow.
